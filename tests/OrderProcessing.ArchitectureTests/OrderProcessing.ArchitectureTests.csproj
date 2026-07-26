@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="NetArchTest.Rules" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\OrderProcessing.Api\OrderProcessing.Api.csproj" />
+    <ProjectReference Include="..\..\src\OrderProcessing.Application\OrderProcessing.Application.csproj" />
+    <ProjectReference Include="..\..\src\OrderProcessing.Domain\OrderProcessing.Domain.csproj" />
+    <ProjectReference Include="..\..\src\OrderProcessing.Infrastructure\OrderProcessing.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\OrderProcessing.Persistence\OrderProcessing.Persistence.csproj" />
+    <ProjectReference Include="..\..\src\OrderProcessing.SharedKernel\OrderProcessing.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>
